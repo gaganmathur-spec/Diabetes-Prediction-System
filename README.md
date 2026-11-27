@@ -1,21 +1,20 @@
-🧠 Brain Tumor Classification using MRI
+🩺 Diabetes Prediction System
 
-A Machine Learning application that classifies brain MRI images using HOG (Histogram of Oriented Gradients) feature extraction and a Decision Tree Classifier.
+A Machine Learning application that predicts the likelihood of diabetes based on various health-related parameters using a Random Forest Classifier.
 
 🎯 Objective
 
-To analyze brain MRI images and predict tumor categories using image processing and Machine Learning techniques.
+To analyze health-related data, identify potential diabetes cases, and provide real-time risk predictions using Machine Learning techniques.
 
 ✨ Key Features
 
-- 🧠 Brain MRI Image Classification
-- 🔍 HOG (Histogram of Oriented Gradients) Feature Extraction
-- 🌳 Decision Tree Classification
-- 🧹 Image Preprocessing
-- 📊 Model Performance Evaluation
-- ⚡ Real-Time MRI Image Prediction
+- 🌳 Random Forest Classification
+- 🔄 Data Preprocessing & Preparation
+- 🧠 Machine Learning Model Training
+- 📊 Feature Importance Analysis
+- 🎯 Real-Time Diabetes Risk Prediction
 - 🌐 Interactive Streamlit Web Application
 
 🛠️ Tech Stack
 
-Python • OpenCV • Scikit-learn • Streamlit
+Python • Pandas • NumPy • Scikit-learn • Streamlit
