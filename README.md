@@ -1,19 +1,19 @@
 🩺 Diabetes Prediction System
 
-A Machine Learning application that predicts the likelihood of diabetes based on various health-related parameters using a Random Forest Classifier.
+A Machine Learning application that predicts the likelihood of diabetes using a Random Forest Classifier.
 
 🎯 Objective
 
-To analyze health-related data, identify potential diabetes cases, and provide real-time risk predictions using Machine Learning techniques.
+To analyze health data and provide diabetes risk predictions using Machine Learning.
 
 ✨ Key Features
 
-- 🌳 Random Forest Classification
-- 🔄 Data Preprocessing & Preparation
-- 🧠 Machine Learning Model Training
+- 🌳 Random Forest Classifier
+- 🔄 Data Preprocessing
+- 🧠 Model Training
 - 📊 Feature Importance Analysis
-- 🎯 Real-Time Diabetes Risk Prediction
-- 🌐 Interactive Streamlit Web Application
+- 🎯 Real-Time Risk Prediction
+- 🌐 Streamlit Web App
 
 🛠️ Tech Stack
 
