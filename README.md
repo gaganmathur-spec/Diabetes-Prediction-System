@@ -4,9 +4,9 @@ A Machine Learning application that predicts the likelihood of diabetes using a 
 
 🎯 Objective
 
-To analyze health data and provide diabetes risk predictions using Machine Learning.
+To analyze health-related data and provide diabetes risk predictions using Machine Learning.
 
-✨ Key Features
+✨ Features
 
 - 🌳 Random Forest Classifier
 - 🔄 Data Preprocessing
@@ -18,3 +18,11 @@ To analyze health data and provide diabetes risk predictions using Machine Learn
 🛠️ Tech Stack
 
 Python • Pandas • NumPy • Scikit-learn • Streamlit
+
+🔬 Workflow
+
+Health Data → Preprocessing → Random Forest Model → Risk Prediction → Result
+
+👨‍💻 Project Type
+
+Machine Learning | Classification | Healthcare | Streamlit Web Application
